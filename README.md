@@ -1,16 +1,18 @@
-### Hi there 👋
+```bash
+Last login: Mon Dec  7 13:02:45 2026 from 10.0.0.1
 
-<!--
-**Zebatuq/Zebatuq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+zebatuq@ton:~$ whoami
+> Zebatuq — TON · Telegram ecosystem
 
-Here are some ideas to get you started:
+zebatuq@ton:~$ cat roles.txt
+> 🛠️ Builder   💻 Developer   📈 Trader
+> 💰 Investor  🖼️ Collector   📣 Influencer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+zebatuq@ton:~$ wallet --status
+> 🐋 Whale
+
+zebatuq@ton:~$ ls ~/interests
+> 🤖 ai/   🦊 furry/   🐱 cats/
+
+zebatuq@ton:~$ █
+```
